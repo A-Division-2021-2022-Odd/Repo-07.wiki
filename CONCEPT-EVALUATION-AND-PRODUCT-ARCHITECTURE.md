@@ -15,3 +15,5 @@
 |score(+)| |datum|16|33|12|19|
 |score(-)| |datum|-23|0|-15|-14|
 |total| |datum|-7|33|-3|5|
+## FUNCTION CLUSTERING
+![FUNCTION CLUSTERING](https://i.postimg.cc/6qNVnPV6/Server-Network-Diagram-2.jpg)
