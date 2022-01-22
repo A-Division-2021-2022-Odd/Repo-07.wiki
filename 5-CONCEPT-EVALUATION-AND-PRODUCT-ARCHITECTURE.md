@@ -24,6 +24,12 @@
 |Light weight|Datum|Reference|
 |Portable|Datum|Reference|
 ### DESIGN 2
+|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
+|----------|---------------|-----------------------|
+|User friendly|-|The design is operated through wireless and phone applications and it is complicated to use compared to datum|
+|Semiautomatic|--|This design is automatic|
+|Light weight|+|weight of design is as similar as datum|
+|portable|++|design is light weight and has wheels hence it is portable|
 ## 5.2 SELECTED DESIGN
 ![selected design](https://www.linkpicture.com/q/IMG-20220122-WA0000.jpg)
 ## 5.3 PRODUCT ARCHITECTURE
