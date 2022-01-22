@@ -48,7 +48,7 @@
 |4|Portable|
 
 ## 5.4 FUNCTION CLUSTERING
-![FUNCTION CLUSTERING](https://i.postimg.cc/6qNVnPV6/Server-Network-Diagram-2.jpg)
+![Function clustering](https://i.postimg.cc/wMT7RKGH/Server-Network-Diagram-4.jpg)
 ## 5.5 INTERACTION BETWEEN SUBSYSTEM
 |SI.NO|SUBSYSTEM|
 |-----|---------|
