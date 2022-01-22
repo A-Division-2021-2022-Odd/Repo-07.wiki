@@ -28,8 +28,15 @@
 |----------|---------------|-----------------------|
 |User friendly|-|The design is operated through wireless and phone applications and it is complicated to use compared to datum|
 |Semiautomatic|--|This design is automatic|
-|Light weight|+|weight of design is as similar as datum|
+|Light weight|+|made up of lightweight parts hence it is light weight |
 |portable|++|design is light weight and has wheels hence it is portable|
+### DESIGN3
+|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
+|----------|---------------|-----------------------|
+|User friendly|0| the design can be operated easily as datum|
+|Semiautomatic| +|manual refill and dispense rangoli automatically|
+|light weight|+| haven't made up of heavy parts , hence it is light weight|
+|portable| +| the design have wheels ,it is portable|
 ## 5.2 SELECTED DESIGN
 ![selected design](https://www.linkpicture.com/q/IMG-20220122-WA0000.jpg)
 ## 5.3 PRODUCT ARCHITECTURE
