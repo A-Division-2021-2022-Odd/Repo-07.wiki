@@ -15,5 +15,55 @@
 |score(+)| |datum|16|33|12|19|
 |score(-)| |datum|-23|0|-15|-14|
 |total| |datum|-7|33|-3|5|
-## FUNCTION CLUSTERING
+## 5.1 JUSTIFICATIONS FOR THE SCORE GIVING
+### DESIGN 1
+|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
+|----------|---------------|-----------------------|
+|User friendly|Datum|Reference|
+|Semiautomatic|Datum|Reference|
+|Light weight|Datum|Reference|
+|Portable|Datum|Reference|
+### DESIGN 2
+## 5.2 SELECTED DESIGN
+## 5.3 PRODUCT ARCHITECTURE
+|SI.NO|OBJECTIVE OBSERVED|
+|-----|------------------|
+|1|User friendly|
+|2|Semiautomatic|
+|3|Lightweight|
+|4|Portable|
+
+## 5.4 FUNCTION CLUSTERING
 ![FUNCTION CLUSTERING](https://i.postimg.cc/6qNVnPV6/Server-Network-Diagram-2.jpg)
+## 5.5 INTERACTION BETWEEN SUBSYSTEM
+|SI.NO|SUBSYSTEM|
+|-----|---------|
+|1| Rangoli making|
+|2|Movement|
+|3|Incation|
+|4|Casing|
+
+|Rangoli making|Movement|Incation|Casing|
+|--------------|--------|--------|------|
+|Material|No|Yes|Yes|
+|Data|No|Yes|No|
+|Spatial|Yes|Yes|Yes|
+
+|Movement|Rangoli making|Incation|Casing|
+|--------|--------------|--------|------|
+|Material|No|Yes|Yes
+|Data|No|Yes|No|
+|Spatial|Yes|Yes|Yes|
+
+|Incation|Movement|Rangoli making|Casing|
+|--------|--------|--------------|------|
+|Material|No|Yes|No|
+|Data|Yes|Yes|No|
+|Spatial|Yes|Yes|No|
+
+|Casing|Incation|Movement|Rangoli making|
+|------|--------|--------|--------------|
+|Material|Yes|No|Yes|
+|Data|No|Yes|Yes|
+|Spatial|Yes|Yes|Yes|
+
