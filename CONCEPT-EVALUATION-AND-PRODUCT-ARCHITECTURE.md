@@ -25,6 +25,7 @@
 |Portable|Datum|Reference|
 ### DESIGN 2
 ## 5.2 SELECTED DESIGN
+![selected design](https://www.linkpicture.com/q/IMG-20220122-WA0000.jpg)
 ## 5.3 PRODUCT ARCHITECTURE
 |SI.NO|OBJECTIVE OBSERVED|
 |-----|------------------|
