@@ -8,13 +8,13 @@
 ## PUGH CHART
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN1|DESIGN2|DESIGN3|DESIGN4|DESIGN5|
 |-----------------|-------|-------|-------|-------|-------|-------|
-|user friendly|9|datum|-|+|-|-|
+|user friendly|9|datum|-|0|-|-|
 |semiautomatic|7|datum|--|+|+|+|
-|light weight|6|datum|+|++|-|++|
+|light weight|6|datum|+|+|-|++|
 |portable|5|datum|++|+|+|-|
-|score(+)| |datum|16|33|12|19|
-|score(-)| |datum|-23|0|-15|-14|
-|total| |datum|-7|33|-3|5|
+|score(+)| |27|16|18|12|19|
+|score(-)| |0|-23|0|-15|-14|
+|total| |27|-7|18|-3|5|
 ## 5.1 JUSTIFICATIONS FOR THE SCORE GIVING
 ### DESIGN 1
 |OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
