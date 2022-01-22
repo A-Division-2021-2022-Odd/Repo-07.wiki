@@ -40,28 +40,28 @@
 |-----|---------|
 |1| Rangoli making|
 |2|Movement|
-|3|Incation|
+|3|Indication|
 |4|Casing|
 
-|Rangoli making|Movement|Incation|Casing|
+|Rangoli making|Movement|Indication|Casing|
 |--------------|--------|--------|------|
 |Material|No|Yes|Yes|
 |Data|No|Yes|No|
 |Spatial|Yes|Yes|Yes|
 
-|Movement|Rangoli making|Incation|Casing|
+|Movement|Rangoli making|Indication|Casing|
 |--------|--------------|--------|------|
 |Material|No|Yes|Yes
 |Data|No|Yes|No|
 |Spatial|Yes|Yes|Yes|
 
-|Incation|Movement|Rangoli making|Casing|
+|Indication|Movement|Rangoli making|Casing|
 |--------|--------|--------------|------|
 |Material|No|Yes|No|
 |Data|Yes|Yes|No|
 |Spatial|Yes|Yes|No|
 
-|Casing|Incation|Movement|Rangoli making|
+|Casing|Indication|Movement|Rangoli making|
 |------|--------|--------|--------------|
 |Material|Yes|No|Yes|
 |Data|No|Yes|Yes|
