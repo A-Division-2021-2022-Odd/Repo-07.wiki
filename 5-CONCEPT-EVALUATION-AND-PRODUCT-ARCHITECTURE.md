@@ -52,32 +52,26 @@
 ## 5.5 INTERACTION BETWEEN SUBSYSTEM
 |SI.NO|SUBSYSTEM|
 |-----|---------|
-|1| Rangoli making|
+|1| Rangoli design|
 |2|Movement|
 |3|Indication|
-|4|Casing|
 
-|Rangoli making|Movement|Indication|Casing|
-|--------------|--------|--------|------|
-|Material|No|Yes|Yes|
-|Data|No|Yes|No|
-|Spatial|Yes|Yes|Yes|
+|Rangoli design|Movement|Indication|
+|--------------|--------|--------|
+|Material|No|No|
+|Data|No|Yes|
+|Spatial|Yes|Yes|
 
-|Movement|Rangoli making|Indication|Casing|
-|--------|--------------|--------|------|
-|Material|No|Yes|Yes
-|Data|No|Yes|No|
-|Spatial|Yes|Yes|Yes|
+|Movement|Rangoli design|Indication|
+|--------|--------------|--------|
+|Material|No|Yes|
+|Data|No|Yes|
+|Spatial|Yes|Yes|
 
-|Indication|Movement|Rangoli making|Casing|
-|--------|--------|--------------|------|
-|Material|No|Yes|No|
+|Indication|Movement|Rangoli design|
+|--------|--------|----------------|
+|Material|No|Yes|
 |Data|Yes|Yes|No|
-|Spatial|Yes|Yes|No|
+|Spatial|Yes|Yes|
 
-|Casing|Indication|Movement|Rangoli making|
-|------|--------|--------|--------------|
-|Material|Yes|No|Yes|
-|Data|No|Yes|Yes|
-|Spatial|Yes|Yes|Yes|
 
