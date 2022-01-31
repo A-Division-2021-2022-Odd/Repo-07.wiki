@@ -19,10 +19,10 @@
 ### DESIGN 1
 |OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
 |----------|---------------|-----------------------|
-|User friendly|Datum|Reference|
-|Semiautomatic|Datum|Reference|
-|Light weight|Datum|Reference|
-|Portable|Datum|Reference|
+|User friendly|+|can take input and draw|
+|Semiautomatic|+|manual refill and automatically dispense rangoli|
+|Light weight|-|metal parts are used hence machine is heavy|
+|Portable|--|it has belt mechanism hence it is not portable|
 ### DESIGN 2
 |OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
 |----------|---------------|-----------------------|
@@ -37,6 +37,13 @@
 |Semiautomatic| +|manual refill and dispense rangoli automatically|
 |light weight|+| haven't made up of heavy parts , hence it is light weight|
 |portable| +| the design have wheels ,it is portable|
+### DESIGN4
+|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
+|----------|---------------|-----------------------|
+|User friendly|0|
+|Semi automatic|+|
+|Light weight|+|
+portable|+|
 ## 5.2 SELECTED DESIGN
 ![selected design](https://www.linkpicture.com/q/IMG-20220122-WA0000.jpg)
 ## 5.3 PRODUCT ARCHITECTURE
