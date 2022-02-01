@@ -52,7 +52,7 @@ portable|+|it has wheels hence it is portable|
 |light weight|+|reference|
 |portable|+|reference
 ## 5.2 SELECTED DESIGN
-![selected design](https://www.linkpicture.com/q/IMG-20220122-WA0000.jpg)
+
 ## 5.3 PRODUCT ARCHITECTURE
 |SI.NO|OBJECTIVE OBSERVED|
 |-----|------------------|
@@ -69,23 +69,28 @@ portable|+|it has wheels hence it is portable|
 |1| Rangoli design|
 |2|Movement|
 |3|Indication|
+|4|Storage|
 
-|Rangoli design|Movement|Indication|
-|--------------|--------|--------|
-|Material|No|No|
-|Data|No|Yes|
-|Spatial|Yes|Yes|
+|Rangoli design|Movement|Indication|Storage|
+|--------------|--------|----------|-------|
+|Material|No|No|N0|
+|Data|No|Yes|Yes|
+|Spatial|Yes|Yes|Yes|
 
-|Movement|Rangoli design|Indication|
-|--------|--------------|--------|
-|Material|No|Yes|
-|Data|No|Yes|
-|Spatial|Yes|Yes|
+|Movement|Rangoli design|Indication|Storage|
+|--------|--------------|----------|-------|
+|Material|No|Yes|No|
+|Data|No|Yes|Yes|
+|Spatial|Yes|Yes|Yes|
 
-|Indication|Movement|Rangoli design|
-|--------|--------|----------------|
-|Material|No|Yes|
+|Indication|Movement|Rangoli design|Storage|
+|--------|--------|----------------|-------|
+|Material|No|No|Yes|
 |Data|Yes|Yes|No|
-|Spatial|Yes|Yes|
+|Spatial|Yes|Yes|Yes|
 
-
+|Storage|Indication|Movement|Rangoli design|
+|-------|----------|--------|--------------|
+|Material|No|No|Yes|
+|Data|Yes|Yes|No|
+|Spatial|Yes|Yes|Yes|
