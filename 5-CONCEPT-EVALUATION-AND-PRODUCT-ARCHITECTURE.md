@@ -33,17 +33,24 @@
 ### DESIGN3
 |OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
 |----------|---------------|-----------------------|
-|User friendly|0| the design can be operated easily as datum|
+|User friendly|+| the design can be operated easily by user|
 |Semiautomatic| +|manual refill and dispense rangoli automatically|
-|light weight|+| haven't made up of heavy parts , hence it is light weight|
+|light weight|0| it is heavy compared to datum|
 |portable| +| the design have wheels ,it is portable|
 ### DESIGN4
 |OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
 |----------|---------------|-----------------------|
-|User friendly|0|
-|Semi automatic|+|
-|Light weight|+|
-portable|+|
+|User friendly|0|the design can be operated as similar as datum|
+|Semi automatic|+|manual refill |
+|Light weight|+|it doesn't made up of heavy parts hence it is lightweight|
+portable|+|it has wheels hence it is portable|
+### DESIGN5
+|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
+|----------|---------------|-----------------------|
+|User friendly|+|reference|
+|semiautomatic|+|reference|
+|light weight|+|reference|
+|portable|+|reference
 ## 5.2 SELECTED DESIGN
 ![selected design](https://www.linkpicture.com/q/IMG-20220122-WA0000.jpg)
 ## 5.3 PRODUCT ARCHITECTURE
