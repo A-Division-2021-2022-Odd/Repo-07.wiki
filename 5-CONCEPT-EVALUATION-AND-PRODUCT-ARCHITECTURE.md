@@ -52,7 +52,7 @@ portable|+|it has wheels hence it is portable|
 |light weight|+|reference|
 |portable|+|reference
 ## 5.2 SELECTED DESIGN
-
+![Concept selection](https://www.linkpicture.com/q/IMG-20220201-WA0037.jpg)
 ## 5.3 PRODUCT ARCHITECTURE
 |SI.NO|OBJECTIVE OBSERVED|
 |-----|------------------|
